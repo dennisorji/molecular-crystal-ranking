@@ -1,0 +1,17 @@
+# Data and artifact availability
+
+## External data
+
+- OMC25: source of periodic molecular-crystal configurations and recorded DFT reference energies. Notebook 01 records acquisition and screening; the historical analysis used the verified archive member train/data0003.aselmdb.
+- Cambridge Seventh Crystal Structure Prediction Blind Test supplementary archive: the SI-C structural candidate archive is documented in Notebook 07. It is used for external structural case studies, not a comprehensive reference-energy benchmark.
+- SSSP PBE Efficiency 1.3.0 pseudopotentials and pretrained MACE-OFF23 Small / MACE-MP-0 Small models: obtain from their original providers, using the model and file fingerprints recorded in the notebooks.
+
+## Redistribution
+
+Third-party archives, model weights, pseudopotentials and structural data are not automatically covered by the repository MIT license. Consult the original source terms before redistributing any of them. The repository will initially contain original analysis code and permitted computational records; raw datasets are not included.
+
+## Derived artifacts
+
+The benchmark partition manifest, feature tables, evaluation summaries, query histories, model manifests, DFT input/output fingerprints and figure source tables should be inventoried and checked for redistribution permission before release. Availability and completeness are not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
+
+No preprint DOI or permanent data archive has been assigned in this documentation.
