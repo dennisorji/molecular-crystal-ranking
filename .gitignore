@@ -1,0 +1,34 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Credentials and local configuration
+*.pem
+*.key
+credentials.json
+secrets.json
+# Large raw data and transient calculations
+*.aselmdb
+*.lmdb
+*.pt
+*.pth
+*.ckpt
+*.model
+*.zip
+*.tar
+*.tar.gz
+*.save/
+*.wfc*
+*.partial
+data/raw/
+scratch/
+tmp/
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
