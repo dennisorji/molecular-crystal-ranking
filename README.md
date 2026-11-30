@@ -23,6 +23,8 @@ Research code and computational records for a study of retrospective molecular-c
 | 06 | MACE-OFF23 / MACE-MP-0 ranking, risk estimation, query allocation |
 | 07 | Cambridge seventh CSP blind-test structural case studies and physical reliability |
 
+The seven cleaned notebooks are committed under [`notebooks/`](notebooks/). Their SHA-256 checksums are recorded in [`NOTEBOOK_SHA256SUMS.txt`](NOTEBOOK_SHA256SUMS.txt).
+
 ## Key findings
 
 The screened OMC25 benchmark comprises 348 ranking groups and 1,154 candidate configurations. The original frozen internal test (49 groups; 165 candidates) showed improved observed minimum-energy discovery for volume plus normalized van der Waals overlap versus minimum volume alone (71.43% versus 61.22% at one query; 93.88% versus 85.71% at two queries). Only the one-query regret-reduction interval excluded zero among the four reported paired test intervals.
@@ -35,8 +37,9 @@ The benchmark uses stored DFT-derived geometries and recorded reference-energy l
 
 ## Repository status
 
-Documentation is being assembled. The seven cleaned notebooks, permitted derived artifacts and figures will be added separately; the current repository is not yet a complete executable reproduction package.
+The seven cleaned notebooks and their integrity manifest are now committed. The repository is not yet a complete executable reproduction package: permitted derived artifacts, source tables, figure files, and a tested fresh-environment execution workflow still require separate curation and verification.
 
+- [Notebook index](notebooks/README.md)
 - [Reproducibility notes](REPRODUCIBILITY.md)
 - [Data and artifact policy](DATA_AVAILABILITY.md)
 - [Citation metadata](CITATION.cff)
