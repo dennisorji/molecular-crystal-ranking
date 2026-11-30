@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite this repository and the associated preprint when available."
+title: "Decision Reliability in Molecular-Crystal Energy Ranking"
+type: software
+authors:
+  - family-names: Orji
+    given-names: Dennis Obinna
+repository-code: "https://github.com/dennisorji/molecular-crystal-ranking"
+license: MIT
+keywords:
+  - molecular crystals
+  - crystal structure prediction
+  - energy ranking
+  - machine learning
+  - interatomic potentials
+  - density functional theory
