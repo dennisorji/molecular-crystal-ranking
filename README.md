@@ -35,6 +35,10 @@ Independent fixed-geometry Quantum ESPRESSO PBE-D3 calculations reproduced the o
 
 The benchmark uses stored DFT-derived geometries and recorded reference-energy labels. Query counts are not measured total computational costs. Neither the internal ranking results nor the Cambridge structural case studies certify thermodynamic polymorph stability, comprehensive external energy-ranking accuracy, or prospective DFT savings. Possible MLIP pretraining exposure remains unresolved. Negative and inconclusive results are part of the scientific record.
 
+## Environment and release inventory
+
+Recorded notebook-specific software environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). The location and release status of derived tables, atomistic calculations, model outputs, figures, and supplementary materials are summarized in [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md).
+
 ## Repository status
 
 The seven cleaned notebooks and their integrity manifest are now committed. The repository is not yet a complete executable reproduction package: permitted derived artifacts, source tables, figure files, and a tested fresh-environment execution workflow still require separate curation and verification.
