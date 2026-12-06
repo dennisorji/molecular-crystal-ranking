@@ -1,0 +1,10 @@
+{
+  "repo_id": "facebook/OMC25",
+  "repo_type": "dataset",
+  "revision": "5730920a2099cbc93613f7f0b8b98a8c607d47af",
+  "filename": "omc25-starting-crystals.csv",
+  "sha256": "afd58adbbc5fba225def6903af9fd41b374282259512bafe5102a5c53f9d3832",
+  "reference_level": "PBE-D3",
+  "downloaded_utc": "2026-10-20T04:35:45.965241+00:00",
+  "source_paper_doi": "10.1038/s41597-026-06628-2"
+}
