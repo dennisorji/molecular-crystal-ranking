@@ -16,7 +16,7 @@ The research workflow retains supporting artifacts in the private Google Drive p
 
 | Area | Retained artifact families | Public-repository status |
 |---|---|---|
-| Source and provenance | OMC25 source metadata, archive/shard manifests, environment snapshot | Metadata is documented in the notebooks; raw archive and shard are not included |
+| Source and provenance | OMC25 source metadata, archive/shard manifests, environment snapshot | OMC25 source metadata and the Notebook 01 initial CPU-runtime snapshot are committed under `manifests/`; raw archive and shard are not included |
 | Benchmark construction | Candidate/group inventories, split manifests, feature tables, structural and chemistry audits | Derived CSV/JSON files remain in the private working archive |
 | Frozen evaluation | Baseline comparisons, pairwise-ranking evaluations, query plans, evaluation summaries, bootstrap and robustness records | Derived CSV/JSON files remain in the private working archive |
 | Sequential acquisition | Notebook 04 policy evaluations, query histories, failure characterization, and checkpoints | Results remain in the private working archive |
