@@ -37,7 +37,7 @@ The benchmark uses stored DFT-derived geometries and recorded reference-energy l
 
 ## Environment and release inventory
 
-Recorded notebook-specific software environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). The location and release status of derived tables, atomistic calculations, model outputs, figures, and supplementary materials are summarized in [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md).
+Recorded notebook-specific software environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). The location and release status of derived tables, atomistic calculations, model outputs, figures, and supplementary materials are summarized in [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md). The source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md).
 
 ## Repository status
 
