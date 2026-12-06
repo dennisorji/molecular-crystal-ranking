@@ -24,11 +24,12 @@ The research workflow retains supporting artifacts in the private Google Drive p
 | MLIP analysis | Notebook 06 MACE predictions, risk analyses, model manifests, and decision-value records | Results and model checkpoints are not included |
 | External structural diagnostics | Notebook 07 Cambridge XXXI/XXXII archive inventory, structural audit, prediction batches, force/stress diagnostics, and case-study records | Derived records remain in the private working archive; the external archive is not included |
 | Atomistic validation | JAGFOM source-verified EXTXYZ structures, export manifests, QE inputs/outputs, pseudopotential records, and cutoff/k-point checks | Calculation files and pseudopotentials are not included |
-| Publication materials | Manuscript draft, supporting information, and working figure/source materials | Not included in this repository |
+| Publication figures | Six manuscript figure PNGs and a machine-readable figure-provenance JSON/checksum record | Retained in the private working archive; the Supporting Information reports that all six PNGs match their saved SHA-256 provenance manifests; not yet committed here |
+| Publication materials | Manuscript draft and supporting information | Retained separately in the private working archive; not included in this repository |
 
 ## Figures and supplementary information
 
-There is not yet a curated, versioned `figures/` release in this repository. Publication figures and their underlying source tables must be selected from the saved research outputs, checked against the final manuscript values, and accompanied by reproducible figure-generation code before release.
+The six manuscript figure PNGs already exist in the private working archive and are reported as SHA-256-verified against their provenance manifests in the working Supporting Information. Their source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md). The PNGs and exact machine-readable provenance JSON are not yet committed to this repository, so there is not yet a public, versioned `figures/` release. Before upload, retrieve the exact files, verify their hashes, and reconcile every value and caption against the final manuscript.
 
 The supporting-information document and manuscript working files remain separate from this public repository. They should be synchronized with the final figure numbering, table numbering, references, and claim limitations before a preprint release.
 
