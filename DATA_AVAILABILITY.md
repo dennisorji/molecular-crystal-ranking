@@ -15,3 +15,8 @@ Third-party archives, model weights, pseudopotentials and structural data are no
 The benchmark partition manifest, feature tables, evaluation summaries, query histories, model manifests, DFT input/output fingerprints and figure source tables should be inventoried and checked for redistribution permission before release. Availability and completeness are not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
 
 No preprint DOI or permanent data archive has been assigned in this documentation.
+
+
+## Artifact inventory and environment
+
+The repository's [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md) distinguishes files committed here from derived results retained in the private working archive and identifies the remaining release checks. Notebook-specific recorded environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). These documents do not imply that private working files are publicly accessible or that a clean end-to-end rerun has been completed.
