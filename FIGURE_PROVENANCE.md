@@ -6,7 +6,7 @@ This map records the source-to-figure relationships documented in the working ma
 
 ## Main-text figures
 
-| Figure | Scientific content | Source of record | Interpretation boundary |
+| Figure | Frozen PNG filename | SHA-256 prefix in the audit report | Scientific content | Source of record | Interpretation boundary |
 |---|---|---|---|
 | 1 | One- and two-query minimum-discovery performance on the 49-group historical frozen test | Notebook 02 executed cell 55 and the frozen-test evaluation summary | The historical test has been inspected; it cannot validate later methods independently |
 | 2 | Four-policy comparison at two retrospective queries per group on 192 development groups | Notebook 04 executed cells 12, 16, 18, 22, 24–26, 56, 58–60 and 64; saved policy-summary CSV | Exploratory development comparison, not independent confirmation |
