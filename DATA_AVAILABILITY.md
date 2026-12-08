@@ -10,6 +10,10 @@
 
 Third-party archives, model weights, pseudopotentials and structural data are not automatically covered by the repository MIT license. Consult the original source terms before redistributing any of them. The repository will initially contain original analysis code and permitted computational records; raw datasets are not included.
 
+## Publication figures
+
+The six original rendered manuscript figures and both historical figure provenance JSON files are available in [`figures/`](figures/). See [`figures/SHA256SUMS.txt`](figures/SHA256SUMS.txt) for their byte-integrity checksums. Underlying figure source tables and other derived artifacts are not yet fully released.
+
 ## Derived artifacts
 
 The benchmark partition manifest, feature tables, evaluation summaries, query histories, model manifests, DFT input/output fingerprints and figure source tables should be inventoried and checked for redistribution permission before release. Availability and completeness are not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
