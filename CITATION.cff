@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this repository if you use the research software."
+message: "Please cite the archived software release if you use this research software."
 title: "Decision Reliability in Molecular-Crystal Energy Ranking"
 type: software
 authors:
@@ -7,6 +7,10 @@ authors:
     given-names: Dennis Obinna
 repository-code: "https://github.com/dennisorji/molecular-crystal-ranking"
 license: MIT
+version: "1.0.0"
+date-released: 2026-12-08
+doi: "10.5281/zenodo.24977446"
+url: "https://doi.org/10.5281/zenodo.24977446"
 keywords:
   - molecular crystals
   - crystal structure prediction

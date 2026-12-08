@@ -10,6 +10,10 @@ Computational chemistry · Molecular crystals · Materials informatics
 
 [Research findings](#research-findings) · [Notebooks](#computational-workflow) · [Figures](figures/) · [Results](results/) · [Reproduction](#figure-reproduction)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24977446.svg)](https://doi.org/10.5281/zenodo.24977446)
+
+[Archived software release v1.0.0](https://doi.org/10.5281/zenodo.24977446) · [GitHub release](https://github.com/dennisorji/molecular-crystal-ranking/releases/tag/v1.0.0)
+
 *Research preprint in preparation*
 
 </div>
@@ -140,5 +144,7 @@ python scripts/reproduce_figures.py --output-dir build/regenerated_figures
 The benchmark uses stored DFT-derived geometries and recorded reference-energy labels. Retrospective query counts do not measure total computational costs. The evaluated internal test and exploratory Cambridge case studies do not establish general external ranking accuracy, thermodynamic polymorph stability, or prospective DFT savings. Potential MLIP pretraining exposure remains unresolved. Figure-level reproduction has been verified; a complete independent rerun of the underlying computational workflow has not been established.
 
 ## Citation and license
+
+Orji, D. O. (2026). *Decision Reliability in Molecular-Crystal Energy Ranking* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24977446
 
 Citation metadata are available in [CITATION.cff](CITATION.cff). Original software and documentation are distributed under the [MIT License](LICENSE). Third-party datasets, model weights, pseudopotentials and other externally sourced materials retain their respective terms.
