@@ -14,7 +14,6 @@ Computational chemistry · Molecular crystals · Materials informatics
 
 [Archived software release v1.0.0](https://doi.org/10.5281/zenodo.24977446) · [GitHub release](https://github.com/dennisorji/molecular-crystal-ranking/releases/tag/v1.0.0)
 
-*Research preprint in preparation*
 
 </div>
 
