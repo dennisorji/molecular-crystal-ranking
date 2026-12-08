@@ -8,6 +8,7 @@ The current GitHub repository contains:
 - The notebook SHA-256 manifest
 - Six original manuscript PNGs, both figure provenance manifests, and figure SHA-256 checksums under [`figures/`](figures/)
 - 23 selected result records (21 originals and two documented aggregate extracts) with an index and SHA-256 checksums under [`results/`](results/)
+- Original v0.2 figure script, portable renderer for all six figures, plotting dependencies and successful recorded render test under [`scripts/`](scripts/)
 - Project overview, reproducibility, data-availability, citation, and license documentation
 
 The repository does **not** currently contain the raw OMC25 or Cambridge archives, the full set of derived CSV/JSON result files, pretrained model weights, pseudopotentials, DFT calculation directories, or the manuscript and supporting-information files.

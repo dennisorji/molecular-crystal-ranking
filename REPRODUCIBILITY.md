@@ -27,6 +27,10 @@ Check archive and artifact fingerprints against the saved manifests before compu
 
 The selected original results are indexed in [`results/README.md`](results/README.md). Run `(cd results && sha256sum -c SHA256SUMS.txt)` from the repository root to check file integrity. The four source files for Figures 1–4 match the original figure-provenance hashes. The selected DFT and Cambridge summaries preserve the recorded settings, hashes and scientific limitations. The two new figure-source extracts cite exact notebook snapshot hashes and zero-based cell indexes. This checks recorded bytes, not independent recalculation or a new test.
 
+## Figure rendering reproduction
+
+Use the tested plotting-only entry point in [`scripts/`](scripts/): install `scripts/requirements-figures.txt` in an isolated environment and run `python scripts/reproduce_figures.py --output-dir build/regenerated_figures`. The [actual recorded test](scripts/render_test_2026-12-08.json) reproduced all six archived PNG SHA-256 values. The renderer consumes the saved aggregates, checks their historical provenance and writes only to a new output directory. The underlying computational experiments have not been independently rerun.
+
 ## Missing prerequisites
 
 Raw source archives, intermediate tables, checkpoints, model weights and DFT logs may be required. See DATA_AVAILABILITY.md. The presence of notebooks does not by itself establish full computational reproducibility. A manifest of redistributable artifacts and an independently tested execution procedure are still needed.

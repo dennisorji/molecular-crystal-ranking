@@ -43,6 +43,10 @@ Recorded notebook-specific software environments are documented in [`ENVIRONMENT
 
 The six original manuscript figures and both historical provenance manifests are available in [`figures/`](figures/). All six PNGs were checked against the recovered archived originals; their bytes are unchanged. See the [figure index](figures/README.md) and [SHA-256 manifest](figures/SHA256SUMS.txt).
 
+## Figure rendering
+
+The original Figures 1–4 plotting script and a portable renderer for all six figures are available in [`scripts/`](scripts/). The 8 December 2026 rendering test reproduced all six archived PNGs byte-for-byte from verified saved result records. See the [instructions](scripts/README.md) and [actual test report](scripts/render_test_2026-12-08.json). This verifies figure rendering only, not full computational reproduction.
+
 ## Selected results
 
 Selected result records from all seven notebooks are available under [`results/`](results/): 21 preserved original files and two labeled extracts from the saved outputs for Figures 5–6. They include benchmark readiness, historical evaluation, matched acquisition, independent fixed-geometry QE reports and Cambridge physical-reliability diagnostics. See the [result inventory](results/README.md) and [checksums](results/SHA256SUMS.txt).

@@ -32,3 +32,6 @@ tmp/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Locally regenerated figure outputs
+/build/

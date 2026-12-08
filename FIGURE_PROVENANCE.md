@@ -31,6 +31,8 @@ It also records an earlier figure-provenance directory under `Polymorph_Preprint
 
 The four original source files named in the v0.2 provenance manifest are now present under `results/`, and their full SHA-256 digests match that manifest. Figures 5 and 6 remain traced to the original executed notebook outputs and the v0.4 manifest; the new aggregate extracts are explicitly labeled and preserve the displayed precision. Historical source hashes are not altered.
 
+The [portable renderer](scripts/reproduce_figures.py) and [archived v0.2 source](scripts/archive/build_preprint_figures_v0_2.py) are committed. The [8 December rendering test](scripts/render_test_2026-12-08.json) matched all six original PNG SHA-256 hashes from saved aggregate sources. The original v0.4 combined manuscript builder remains in the historical archives; the portable renderer adapts only its plotting logic.
+
 Remaining checks before preprint release:
 
 1. Verify remaining underlying source records against the cited notebook outputs, without changing the historical test or refitting models.
