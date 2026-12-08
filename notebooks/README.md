@@ -1,8 +1,6 @@
-# Research Notebooks
+# Research notebooks
 
-Seven cleaned Jupyter notebooks documenting the computational research workflow for molecular-crystal energy ranking.
-
-The notebooks preserve their saved outputs, computational records, and scientific corrections.
+Seven Jupyter notebooks document the computational analyses for molecular-crystal energy ranking. Original computational outputs and methodological records are retained.
 
 ## Notebook sequence
 
@@ -20,4 +18,4 @@ The repository-root file `NOTEBOOK_SHA256SUMS.txt` records SHA-256 checksums for
 
 ## Reproducibility
 
-See the root-level [REPRODUCIBILITY.md](../REPRODUCIBILITY.md) and [DATA_AVAILABILITY.md](../DATA_AVAILABILITY.md). The notebooks are historical computational records; a complete fresh-environment rerun has not yet been established.
+See [REPRODUCIBILITY.md](../REPRODUCIBILITY.md) and [DATA_AVAILABILITY.md](../DATA_AVAILABILITY.md). The notebooks are historical computational records; a complete fresh-environment rerun has not yet been established.

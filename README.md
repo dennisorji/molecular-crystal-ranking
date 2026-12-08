@@ -1,64 +1,60 @@
 # Decision Reliability in Molecular-Crystal Energy Ranking
 
-Research code and computational records for a study of retrospective molecular-crystal energy ranking, decision-oriented reference-energy acquisition, and the physical reliability of machine-learned interatomic potentials.
+Computational research on geometry-based energy ranking, reference-energy acquisition strategies, machine-learned interatomic potentials (MLIPs), and physical validation of molecular-crystal candidates.
 
 **Author:** Dennis Obinna Orji  
-**Manuscript status:** Preprint in preparation. No DOI or publication claim is made.
+**Manuscript:** Preprint in preparation.
 
-## Scientific questions
+## Research overview
 
-- Can geometry-derived packing descriptors improve low-energy candidate selection beyond minimum volume?
-- Does sequential acquisition of energy labels improve decisions at matched query budgets?
-- Can pretrained interatomic potentials improve ranking, and how sensitive are their predictions to geometry and dispersion treatment?
-
-## Research workflow
-
-| Notebook | Focus |
-|---|---|
-| 01 | Environment, OMC25 provenance, structural screening, benchmark construction |
-| 02 | Geometry representation, pairwise ranking, frozen internal test |
-| 03 | Decision-level physical interpretation and independent periodic DFT |
-| 04 | Sequential acquisition, adaptive updates, and failure analysis |
-| 05 | Decision value, variable budgets, information-based acquisition |
-| 06 | MACE-OFF23 / MACE-MP-0 ranking, risk estimation, query allocation |
-| 07 | Cambridge seventh CSP blind-test structural case studies and physical reliability |
-
-The seven cleaned notebooks are committed under [`notebooks/`](notebooks/). Their SHA-256 checksums are recorded in [`NOTEBOOK_SHA256SUMS.txt`](NOTEBOOK_SHA256SUMS.txt).
+The study examines whether geometric descriptors improve minimum-energy candidate selection, whether adaptive acquisition improves decisions at matched query budgets, and how the performance of pretrained MLIPs depends on geometry and dispersion treatment.
 
 ## Key findings
 
-The screened OMC25 benchmark comprises 348 ranking groups and 1,154 candidate configurations. The original frozen internal test (49 groups; 165 candidates) showed improved observed minimum-energy discovery for volume plus normalized van der Waals overlap versus minimum volume alone (71.43% versus 61.22% at one query; 93.88% versus 85.71% at two queries). Only the one-query regret-reduction interval excluded zero among the four reported paired test intervals.
+- The screened OMC25 benchmark contains 348 ranking groups and 1,154 candidate configurations. On the original frozen internal test (49 groups, 165 candidates), the volume and normalized van der Waals overlap ranker achieved minimum-energy discovery rates of 71.43% and 93.88% at one and two queries, respectively, compared with 61.22% and 85.71% for minimum volume. Only the one-query regret-reduction confidence interval excluded zero among the four reported paired intervals.
+- Adaptive and Fisher-information-based acquisition did not establish consistent superiority over fixed selection at matched query budgets.
+- MACE-OFF23 improved observed ranking performance in eligible development populations. A two-query advantage over the physics-informed classical ranker was not statistically resolved.
+- Independent fixed-geometry PBE-D3 calculations in Quantum ESPRESSO reproduced the energy ordering of the selected JAGFOM pair, with a residual cross-method energy-gap discrepancy. Cambridge crystal structure prediction (CSP) case studies demonstrated sensitivity to the potential, geometry preparation, and dispersion treatment.
 
-Independent fixed-geometry Quantum ESPRESSO PBE-D3 calculations reproduced the ordering of the selected JAGFOM reference pair, but a residual cross-method energy-gap discrepancy remained. Adaptive and information-based strategies did not establish consistent decision superiority. MACE-OFF23 improved observed ranking in eligible development populations; the Cambridge case studies revealed substantial dependence on potential, geometry preparation, and dispersion treatment.
+## Computational workflow
+
+| Notebook | Analysis |
+|---|---|
+| [01](notebooks/01_environment_provenance_audit.ipynb) | Data provenance, structural screening, benchmark construction |
+| [02](notebooks/02_geometry_representation_and_methodology.ipynb) | Geometric descriptors, pairwise ranking, internal evaluation |
+| [03](notebooks/03_physical_interpretation_and_atomistic_validation.ipynb) | Physical interpretation and independent periodic DFT |
+| [04](notebooks/04_decision_directed_sequential_acquisition.ipynb) | Sequential acquisition and failure analysis |
+| [05](notebooks/05_decision_value_acquisition_design.ipynb) | Decision value and information-based acquisition |
+| [06](notebooks/06_deep_learning_and_mlip_crystal_ranking.ipynb) | Pretrained MACE potentials, ranking risk, query allocation |
+| [07](notebooks/07_independent_benchmark_and_physical_reliability.ipynb) | Cambridge CSP case studies and physical reliability |
+
+## Repository contents
+
+| Directory or file | Contents |
+|---|---|
+| [notebooks/](notebooks/) | Seven computational notebooks and saved outputs |
+| [results/](results/) | Selected benchmark, acquisition, MLIP, DFT and physical-validation results |
+| [figures/](figures/) | Six manuscript figures and provenance manifests |
+| [scripts/](scripts/) | Figure-rendering code, dependencies and verification report |
+| [manifests/](manifests/) | OMC25 source provenance and initial computational environment |
+| [ARTIFACT_INVENTORY.md](ARTIFACT_INVENTORY.md) | Inventory of available research artifacts |
+| [ENVIRONMENT.md](ENVIRONMENT.md) | Recorded computational environments |
+
+## Figure reproduction
+
+Install the plotting dependencies in an isolated Python environment and run:
+
+```sh
+python -m pip install -r scripts/requirements-figures.txt
+python scripts/reproduce_figures.py --output-dir build/regenerated_figures
+```
+
+The [rendering verification report](scripts/render_test_2026-12-08.json) records exact SHA-256 matches for all six PNGs. See [plotting instructions](scripts/README.md) and [figure provenance](FIGURE_PROVENANCE.md).
 
 ## Scope and limitations
 
-The benchmark uses stored DFT-derived geometries and recorded reference-energy labels. Query counts are not measured total computational costs. Neither the internal ranking results nor the Cambridge structural case studies certify thermodynamic polymorph stability, comprehensive external energy-ranking accuracy, or prospective DFT savings. Possible MLIP pretraining exposure remains unresolved. Negative and inconclusive results are part of the scientific record.
+The benchmark uses stored DFT-derived geometries and recorded reference-energy labels. Retrospective query counts do not represent measured computational costs. The internal test and Cambridge case studies do not establish thermodynamic polymorph stability, comprehensive external energy-ranking accuracy, or prospective DFT savings. Possible MLIP pretraining exposure remains unresolved. Figure rendering is reproducible from the available aggregate results; a complete independent rerun of the computational workflow has not been established.
 
-## Environment and release inventory
+## Citation and license
 
-Recorded notebook-specific software environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). The location and release status of derived tables, atomistic calculations, model outputs, figures, and supplementary materials are summarized in [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md). The source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md). The verified OMC25 source record and initial runtime snapshot are in [`manifests/`](manifests/).
-
-## Figures
-
-The six original manuscript figures and both historical provenance manifests are available in [`figures/`](figures/). All six PNGs were checked against the recovered archived originals; their bytes are unchanged. See the [figure index](figures/README.md) and [SHA-256 manifest](figures/SHA256SUMS.txt).
-
-## Figure rendering
-
-The original Figures 1–4 plotting script and a portable renderer for all six figures are available in [`scripts/`](scripts/). The 8 December 2026 rendering test reproduced all six archived PNGs byte-for-byte from verified saved result records. See the [instructions](scripts/README.md) and [actual test report](scripts/render_test_2026-12-08.json). This verifies figure rendering only, not full computational reproduction.
-
-## Selected results
-
-Selected result records from all seven notebooks are available under [`results/`](results/): 21 preserved original files and two labeled extracts from the saved outputs for Figures 5–6. They include benchmark readiness, historical evaluation, matched acquisition, independent fixed-geometry QE reports and Cambridge physical-reliability diagnostics. See the [result inventory](results/README.md) and [checksums](results/SHA256SUMS.txt).
-
-## Repository status
-
-The seven cleaned notebooks, their integrity manifest, the six original figures, both figure provenance manifests, and 23 selected result records are committed. The repository is not yet a complete executable reproduction package: additional permitted derived artifacts, remaining source tables, and a tested fresh-environment execution workflow still require separate curation and verification.
-
-- [Notebook index](notebooks/README.md)
-- [Reproducibility notes](REPRODUCIBILITY.md)
-- [Data and artifact policy](DATA_AVAILABILITY.md)
-- [Citation metadata](CITATION.cff)
-- [License](LICENSE)
-
-The MIT license applies to original software and associated documentation only. Third-party datasets, model weights, pseudopotentials and other externally sourced material retain their own terms. The manuscript DOI and archived release will be added when available.
+See [CITATION.cff](CITATION.cff), [REPRODUCIBILITY.md](REPRODUCIBILITY.md), and [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md). The [MIT License](LICENSE) applies to original software and documentation. Third-party datasets, model weights, pseudopotentials, and other externally sourced materials retain their respective terms.

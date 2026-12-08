@@ -1,6 +1,8 @@
 # Source and runtime manifests
 
-- `omc25_source.json` records the upstream OMC25 dataset repository, exact source revision, source CSV filename, checksum, reference level, and source-paper DOI. It is provenance metadata only; the dataset itself is not redistributed here.
-- `notebook01_initial_environment.json` is the saved initial CPU-runtime snapshot from Notebook 01. It is not a lock file for the full seven-notebook workflow.
+| File | Contents |
+|---|---|
+| [omc25_source.json](omc25_source.json) | OMC25 repository, source revision, filename, checksum, reference method and source-paper DOI |
+| [notebook01_initial_environment.json](notebook01_initial_environment.json) | Initial CPU runtime recorded in Notebook 01 |
 
-See [ENVIRONMENT.md](../ENVIRONMENT.md) for the separate notebook-specific environment records and limitations.
+These files provide provenance metadata. They do not include the underlying dataset or specify a unified computational environment. See [ENVIRONMENT.md](../ENVIRONMENT.md).

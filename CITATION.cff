@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this research software, please cite this repository and the associated preprint when available."
+message: "Please cite this repository if you use the research software."
 title: "Decision Reliability in Molecular-Crystal Energy Ranking"
 type: software
 authors:

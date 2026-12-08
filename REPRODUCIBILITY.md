@@ -1,36 +1,35 @@
 # Reproducibility
 
-## Status
+## Computational workflow
 
-The seven notebooks are historical computational records, not a clean, self-contained pipeline. Saved outputs and failed attempts are retained. A complete rerun from a fresh environment has not been established.
+The [seven notebooks](notebooks/) document the original analyses and preserve their outputs. The workflow comprises source acquisition and benchmark construction (01), geometry-based ranking (02), fixed-geometry DFT (03), sequential acquisition and decision-value analysis (04–05), pretrained MACE inference and risk assessment (06), and Cambridge structural diagnostics (07).
 
-## Execution order
+The original analyses used several Google Colab runtimes. See [ENVIRONMENT.md](ENVIRONMENT.md) for recorded versions, CPU Quantum ESPRESSO settings and GPU inference requirements. A single environment for the complete workflow has not been validated.
 
-1. Read Notebook 01 for source acquisition, provenance, screening and partition construction.
-2. Read Notebook 02 for feature generation, model fitting and the frozen internal test.
-3. Read Notebook 03 for source-verified JAGFOM structures and independent fixed-geometry DFT.
-4. Read Notebooks 04 and 05 for restricted-oracle sequential acquisition and decision-value experiments.
-5. Read Notebook 06 for pretrained MACE inference and risk analysis.
-6. Read Notebook 07 for external Cambridge structural diagnostics.
+## Figure reproduction
 
-## Environment
+From the repository root, with Python 3.13.5 in an isolated environment:
 
-The original workflow used Google Colab, Python, NumPy, pandas, scikit-learn, ASE, pymatgen, OXtalign and ASE database backends. Specific installation commands and version checks are recorded in the notebooks. Notebook 03 uses a source-built CPU Quantum ESPRESSO 7.6 executable and verified SSSP 1.3.0 PBE Efficiency pseudopotentials; Notebook 06 records the MACE model configurations and numerical precision. GPU-dependent inference steps require a suitable PyTorch/CUDA environment. A single pinned environment covering every historical runtime has not yet been reconstructed.
+```sh
+python -m pip install -r scripts/requirements-figures.txt
+python scripts/reproduce_figures.py --output-dir build/regenerated_figures
+```
 
-## Paths and integrity
+The renderer verifies its inputs, uses saved aggregate results and writes to a new directory. The [verification report](scripts/render_test_2026-12-08.json) records exact SHA-256 matches for all six figures. See [scripts/README.md](scripts/README.md) for details.
 
-Historical paths under /content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al and temporary Colab paths are retained as originally executed. These are historical project identifiers, not journal submission claims. Recreate the expected directory layout or adapt a separate working copy. Never change the original split salt, frozen decisions, source row identifiers or reference labels.
+## Integrity verification
 
-Check archive and artifact fingerprints against the saved manifests before computation. Do not run all cells indiscriminately: some intentionally refuse to overwrite existing artifacts, and some require separate runtime setups or large downloads. Use a separate scratch workspace for reproduction attempts. Preserve original outputs and the historical test partition; do not use that partition to select new models.
+From the repository root on a system with `sha256sum`:
 
-## Aggregate result verification
+```sh
+sha256sum -c NOTEBOOK_SHA256SUMS.txt
+(cd figures && sha256sum -c SHA256SUMS.txt)
+(cd results && sha256sum -c SHA256SUMS.txt)
+(cd scripts && sha256sum -c SHA256SUMS.txt)
+```
 
-The selected original results are indexed in [`results/README.md`](results/README.md). Run `(cd results && sha256sum -c SHA256SUMS.txt)` from the repository root to check file integrity. The four source files for Figures 1–4 match the original figure-provenance hashes. The selected DFT and Cambridge summaries preserve the recorded settings, hashes and scientific limitations. The two new figure-source extracts cite exact notebook snapshot hashes and zero-based cell indexes. This checks recorded bytes, not independent recalculation or a new test.
+## Computational requirements and limitations
 
-## Figure rendering reproduction
+Historical absolute paths are retained in the notebooks and source records. Reconstruct the required directory layout or adapt a separate working copy. Some notebook cells depend on existing artifacts, external source files or large downloads. Preserve the original split definitions, committed query decisions, source identifiers and reference labels. The previously evaluated internal test is not suitable for selecting new models.
 
-Use the tested plotting-only entry point in [`scripts/`](scripts/): install `scripts/requirements-figures.txt` in an isolated environment and run `python scripts/reproduce_figures.py --output-dir build/regenerated_figures`. The [actual recorded test](scripts/render_test_2026-12-08.json) reproduced all six archived PNG SHA-256 values. The renderer consumes the saved aggregates, checks their historical provenance and writes only to a new output directory. The underlying computational experiments have not been independently rerun.
-
-## Missing prerequisites
-
-Raw source archives, intermediate tables, checkpoints, model weights and DFT logs may be required. See DATA_AVAILABILITY.md. The presence of notebooks does not by itself establish full computational reproducibility. A manifest of redistributable artifacts and an independently tested execution procedure are still needed.
+The available files support result inspection and figure rendering. Full independent reproduction of the computational experiments has not been established. Additional raw source data, intermediate tables, model checkpoints and DFT inputs and outputs may be needed; see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) and [ARTIFACT_INVENTORY.md](ARTIFACT_INVENTORY.md).
