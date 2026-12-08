@@ -43,9 +43,13 @@ Recorded notebook-specific software environments are documented in [`ENVIRONMENT
 
 The six original manuscript figures and both historical provenance manifests are available in [`figures/`](figures/). All six PNGs were checked against the recovered archived originals; their bytes are unchanged. See the [figure index](figures/README.md) and [SHA-256 manifest](figures/SHA256SUMS.txt).
 
+## Selected results
+
+Six original aggregate result files are available under [`results/`](results/), including the four source tables for Figures 1–4, the Notebook 05 scientific closure and the Notebook 06 validation-risk evaluation. See the [result inventory](results/README.md) and [checksums](results/SHA256SUMS.txt).
+
 ## Repository status
 
-The seven cleaned notebooks, their integrity manifest, the six original figures, and both figure provenance manifests are committed. The repository is not yet a complete executable reproduction package: permitted derived artifacts, source tables, and a tested fresh-environment execution workflow still require separate curation and verification.
+The seven cleaned notebooks, their integrity manifest, the six original figures, and both figure provenance manifests, and six selected aggregate result files are committed. The repository is not yet a complete executable reproduction package: additional permitted derived artifacts, remaining source tables, and a tested fresh-environment execution workflow still require separate curation and verification.
 
 - [Notebook index](notebooks/README.md)
 - [Reproducibility notes](REPRODUCIBILITY.md)

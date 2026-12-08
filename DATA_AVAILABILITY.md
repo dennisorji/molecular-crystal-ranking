@@ -16,7 +16,7 @@ The six original rendered manuscript figures and both historical figure provenan
 
 ## Derived artifacts
 
-The benchmark partition manifest, feature tables, evaluation summaries, query histories, model manifests, DFT input/output fingerprints and figure source tables should be inventoried and checked for redistribution permission before release. Availability and completeness are not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
+Six author-generated aggregate result files are available in [`results/`](results/) with a [source index](results/README.md) and [SHA-256 manifest](results/SHA256SUMS.txt). These include the original four figure-source tables for Figures 1–4. No individual crystal records or raw third-party artifacts are included in this release stage. Remaining partition manifests, feature tables, query histories, model records and DFT reports require separate curation and redistribution checks. Full reproduction completeness is not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
 
 No preprint DOI or permanent data archive has been assigned in this documentation.
 

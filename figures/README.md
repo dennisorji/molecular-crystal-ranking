@@ -22,3 +22,8 @@ All six PNG SHA-256 digests were independently recomputed and matched (i) the or
 These are preserved aggregate research figures, not new experiments or newly estimated statistical tests. Their populations differ and must not be pooled. The figures do not establish thermodynamic polymorph stability, a prospective pre-DFT workflow, or demonstrated DFT cost savings.
 
 The original notebook snapshots and underlying result CSV/JSON files remain separate project artifacts; the manifests record the source filenames and hashes available at figure-generation time.
+
+
+## Available original source results
+
+The four v0.2 figure-source files are committed in [`../results/`](../results/) and match their original recorded hashes. See the [results index](../results/README.md). Figures 5 and 6 continue to use the historical executed notebook outputs documented in the v0.4 provenance record.

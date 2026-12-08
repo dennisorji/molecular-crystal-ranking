@@ -1,0 +1,25 @@
+{
+  "baseline": "frozen_top_two",
+  "baseline_mean_regret_kJ_mol": 0.529495837646,
+  "baseline_minima_discovered": 178,
+  "development_groups": 192,
+  "development_queries_per_policy": 384,
+  "fisher_sequential_learning_improvement": false,
+  "maximum_remaining_discovery_groups": 14,
+  "new_dft_calculations": false,
+  "new_independent_validation_completed": false,
+  "new_model_training": false,
+  "new_reference_labels_accessed": false,
+  "notebook": "05",
+  "original_test_history": "Historical static-model test was evaluated in Notebook 02.",
+  "project": "JCTC_polymorph_ranking",
+  "research_decision": "No further adaptive-policy optimization on already inspected development outcomes.",
+  "ridge_q2_regret_improvement": false,
+  "source_artifacts_sha256": {
+    "energy_regression": "019ad9441306c4d62edc8e9be9d9c507ed5ac6ef5913708c10e5f3ab06294409",
+    "policy_summary": "8f5df7698372c3dcd0cc695ab3c478ac0c6c22ae328a308fe6febd7fde70e0b5",
+    "sequential_comparison": "c105ae45e3639e508cdd4f6ea17fe39decfeb165693de71a513fa9291d341bef",
+    "training_accounting": "cbff28135b13783d89b0098021df8bbafab8258261fb52bc5ea205f3b43c405b"
+  },
+  "status": "exploratory_investigation_closed"
+}

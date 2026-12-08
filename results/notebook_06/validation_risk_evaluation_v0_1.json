@@ -1,0 +1,107 @@
+{
+  "cambridge_test_accessed": false,
+  "combined_calibration_bins": [
+    {
+      "groups": 24,
+      "observed_failure_rate": 0.041666666666666664,
+      "predicted_risk": 0.06180678262908642,
+      "risk_bin": "(-0.001, 0.2]"
+    },
+    {
+      "groups": 10,
+      "observed_failure_rate": 0.5,
+      "predicted_risk": 0.30090859782837853,
+      "risk_bin": "(0.2, 0.4]"
+    },
+    {
+      "groups": 11,
+      "observed_failure_rate": 0.45454545454545453,
+      "predicted_risk": 0.4673517601659357,
+      "risk_bin": "(0.4, 0.6]"
+    },
+    {
+      "groups": 8,
+      "observed_failure_rate": 0.75,
+      "predicted_risk": 0.69523718556211,
+      "risk_bin": "(0.6, 0.8]"
+    },
+    {
+      "groups": 3,
+      "observed_failure_rate": 0.3333333333333333,
+      "predicted_risk": 0.8509255466892386,
+      "risk_bin": "(0.8, 1.0]"
+    }
+  ],
+  "combined_fixed_bin_ECE": 0.08225045218232888,
+  "experiment": "validation_ranking_risk_evaluation",
+  "groups": 56,
+  "historical_test_accessed": false,
+  "observed_failure_rate": 0.32142857142857145,
+  "paired_cluster_bootstrap": {
+    "disagreement_only": {
+      "brier_improvement": 0.014721892128761507,
+      "clusters": 53,
+      "confidence_interval_95": [
+        -0.030274340800381397,
+        0.056119226456576896
+      ]
+    },
+    "margin_only": {
+      "brier_improvement": 0.0201480978476996,
+      "clusters": 53,
+      "confidence_interval_95": [
+        -0.013412297120814674,
+        0.051823768065767044
+      ]
+    },
+    "prevalence_only": {
+      "brier_improvement": 0.056092140933997794,
+      "clusters": 53,
+      "confidence_interval_95": [
+        -0.005357576731792113,
+        0.11175463923431785
+      ]
+    }
+  },
+  "primary_model": "margin_and_disagreement",
+  "primary_selection": "training_group_CV",
+  "results": [
+    {
+      "brier_score": 0.21895647802355647,
+      "groups": 56,
+      "log_loss": 0.6299446272651215,
+      "mean_predicted_risk": 0.29237288135593215,
+      "model": "prevalence_only",
+      "roc_auc": 0.5
+    },
+    {
+      "brier_score": 0.18301243493725824,
+      "groups": 56,
+      "log_loss": 0.5337063292276811,
+      "mean_predicted_risk": 0.2941082132808842,
+      "model": "margin_only",
+      "roc_auc": 0.7836257309941521
+    },
+    {
+      "brier_score": 0.17758622921832018,
+      "groups": 56,
+      "log_loss": 0.524948052832753,
+      "mean_predicted_risk": 0.29314792329196443,
+      "model": "disagreement_only",
+      "roc_auc": 0.7470760233918128
+    },
+    {
+      "brier_score": 0.16286433708955864,
+      "groups": 56,
+      "log_loss": 0.478465738875467,
+      "mean_predicted_risk": 0.31692843299592405,
+      "model": "margin_and_disagreement",
+      "roc_auc": 0.8172514619883041
+    }
+  ],
+  "source_frozen_predictions_sha256": "417ad8d173f1e5b2dbfefe015973ca27f441c0eb2b6960085212892c6f4adfa7",
+  "source_validation_oracle_evaluation_sha256": "33804759a1763ed0288f55dbe40ccfc5bbdbd963186dde5cc32f9939fca39001",
+  "status": "postoracle_development_validation",
+  "validation_previously_inspected": true,
+  "validation_used_for_refitting": false
+}

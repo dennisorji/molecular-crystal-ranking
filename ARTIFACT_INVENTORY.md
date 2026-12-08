@@ -7,6 +7,7 @@ The current GitHub repository contains:
 - Seven cleaned Jupyter notebooks under `notebooks/`
 - The notebook SHA-256 manifest
 - Six original manuscript PNGs, both figure provenance manifests, and figure SHA-256 checksums under [`figures/`](figures/)
+- Six selected aggregate result files with an index and SHA-256 checksums under [`results/`](results/)
 - Project overview, reproducibility, data-availability, citation, and license documentation
 
 The repository does **not** currently contain the raw OMC25 or Cambridge archives, the full set of derived CSV/JSON result files, pretrained model weights, pseudopotentials, DFT calculation directories, or the manuscript and supporting-information files.
@@ -19,10 +20,10 @@ The research workflow retains supporting artifacts in the private Google Drive p
 |---|---|---|
 | Source and provenance | OMC25 source metadata, archive/shard manifests, environment snapshot | OMC25 source metadata and the Notebook 01 initial CPU-runtime snapshot are committed under `manifests/`; raw archive and shard are not included |
 | Benchmark construction | Candidate/group inventories, split manifests, feature tables, structural and chemistry audits | Derived CSV/JSON files remain in the private working archive |
-| Frozen evaluation | Baseline comparisons, pairwise-ranking evaluations, query plans, evaluation summaries, bootstrap and robustness records | Derived CSV/JSON files remain in the private working archive |
-| Sequential acquisition | Notebook 04 policy evaluations, query histories, failure characterization, and checkpoints | Results remain in the private working archive |
-| Decision-value analysis | Notebook 05 acquisition comparisons, energy-regression pilots, and scientific-closure records | Results remain in the private working archive |
-| MLIP analysis | Notebook 06 MACE predictions, risk analyses, model manifests, and decision-value records | Results and model checkpoints are not included |
+| Frozen evaluation | Baseline comparisons, pairwise-ranking evaluations, query plans, evaluation summaries, bootstrap and robustness records | Historical test aggregate summary committed; other files remain private |
+| Sequential acquisition | Notebook 04 policy evaluations, query histories, failure characterization, and checkpoints | Four-policy aggregate CSV committed; other files remain private |
+| Decision-value analysis | Notebook 05 acquisition comparisons, energy-regression pilots, and scientific-closure records | Scientific closure JSON committed; full evaluation source tables remain private |
+| MLIP analysis | Notebook 06 MACE predictions, risk analyses, model manifests, and decision-value records | Matched comparison, risk evaluation and second-query bootstrap aggregates committed; other results and model checkpoints not included |
 | External structural diagnostics | Notebook 07 Cambridge XXXI/XXXII archive inventory, structural audit, prediction batches, force/stress diagnostics, and case-study records | Derived records remain in the private working archive; the external archive is not included |
 | Atomistic validation | JAGFOM source-verified EXTXYZ structures, export manifests, QE inputs/outputs, pseudopotential records, and cutoff/k-point checks | Calculation files and pseudopotentials are not included |
 | Publication figures | Six manuscript figure PNGs and two original machine-readable figure-provenance JSON records | Committed in [`figures/`](figures/); all six PNGs match the recovered archived originals |
@@ -30,7 +31,7 @@ The research workflow retains supporting artifacts in the private Google Drive p
 
 ## Figures and supplementary information
 
-The six original manuscript PNGs and the unchanged v0.2 and v0.4 provenance JSON records are committed under [`figures/`](figures/). Their Git blob identifiers match those independently computed from the recovered archive; the corresponding SHA-256 digests are in [`figures/SHA256SUMS.txt`](figures/SHA256SUMS.txt). Their source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md). Underlying source tables still require separate curation and permission checks; reconcile every value and caption against the final manuscript before release.
+The six original manuscript PNGs and the unchanged v0.2 and v0.4 provenance JSON records are committed under [`figures/`](figures/). Their Git blob identifiers match those independently computed from the recovered archive; the corresponding SHA-256 digests are in [`figures/SHA256SUMS.txt`](figures/SHA256SUMS.txt). Their source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md). The four original source files for Figures 1–4 are committed and hash-matched to the figure provenance; remaining source tables require separate curation and permission checks; reconcile every value and caption against the final manuscript before release.
 
 The supporting-information document and manuscript working files remain separate from this public repository. They should be synchronized with the final figure numbering, table numbering, references, and claim limitations before a preprint release.
 
@@ -43,7 +44,7 @@ The supporting-information document and manuscript working files remain separate
 
 ## Release status
 
-No permanent public data archive or preprint DOI is assigned in this inventory. Until a permitted artifact set is actually uploaded and independently checked, the derived results should be described as retained in the private working archive, not as publicly available.
+No permanent public data archive or preprint DOI is assigned in this inventory. The six listed aggregate results are publicly available in GitHub; other unlisted derived results remain private. Full redistribution clearance and immutable archival release are not yet established.
 
 ## Next release actions
 

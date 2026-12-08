@@ -1,0 +1,121 @@
+{
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261115,
+  "experiment": "full_training_matched_MLIP_classical",
+  "independent_test_accessed": false,
+  "matched_groups": 236,
+  "model_training": false,
+  "paired_results": {
+    "1": {
+      "OFF23_lower_regret_groups": 54,
+      "classical_lower_regret_groups": 26,
+      "discovery_95pct_CI_pp": [
+        4.226694915254246,
+        17.796610169491526
+      ],
+      "discovery_improvement_pp": 11.016949152542372,
+      "groups": 236,
+      "mean_regret_reduction_kJ_mol": 2.4257066407034635,
+      "regret_95pct_CI": [
+        1.32886664638702,
+        3.604897757022852
+      ],
+      "tied_regret_groups": 156
+    },
+    "2": {
+      "OFF23_lower_regret_groups": 15,
+      "classical_lower_regret_groups": 13,
+      "discovery_95pct_CI_pp": [
+        -3.8135593220338984,
+        4.661016949152542
+      ],
+      "discovery_improvement_pp": 0.423728813559322,
+      "groups": 236,
+      "mean_regret_reduction_kJ_mol": 0.09663336145114454,
+      "regret_95pct_CI": [
+        -0.29333531487846254,
+        0.49536727629269833
+      ],
+      "tied_regret_groups": 208
+    }
+  },
+  "resampling_unit": "crystal_group",
+  "source_MLIP_evaluation_sha256": "fc7cc00c4413f80de71710497e53ac373e51252d63bbdf169c3d66057e87b7dd",
+  "source_classical_sha256": "75f1a1e144e8e9585761817d10357fde15d3a6b8ed2b542b75652f351a2d7de0",
+  "source_volume_sha256": "8df17473a42f6430270ce662f3ab496e84fa86dce3d35bf91dcb773f1100d695",
+  "status": "development_post_oracle",
+  "summary": [
+    {
+      "budget": 1,
+      "discovery_pct": 53.813559322033896,
+      "discovery_rate": 0.538135593220339,
+      "groups": 236,
+      "mean_regret_kJ_mol": 5.53574736426618,
+      "median_regret_kJ_mol": 0.0,
+      "method": "MACE-MP-0"
+    },
+    {
+      "budget": 1,
+      "discovery_pct": 70.76271186440678,
+      "discovery_rate": 0.7076271186440678,
+      "groups": 236,
+      "mean_regret_kJ_mol": 2.687463032223479,
+      "median_regret_kJ_mol": 0.0,
+      "method": "MACE-OFF23"
+    },
+    {
+      "budget": 1,
+      "discovery_pct": 53.813559322033896,
+      "discovery_rate": 0.538135593220339,
+      "groups": 236,
+      "mean_regret_kJ_mol": 6.94605253841854,
+      "median_regret_kJ_mol": 0.0,
+      "method": "Minimum volume"
+    },
+    {
+      "budget": 1,
+      "discovery_pct": 59.7457627118644,
+      "discovery_rate": 0.597457627118644,
+      "groups": 236,
+      "mean_regret_kJ_mol": 5.113169672926942,
+      "median_regret_kJ_mol": 0.0,
+      "method": "Physics-informed logistic"
+    },
+    {
+      "budget": 2,
+      "discovery_pct": 80.50847457627118,
+      "discovery_rate": 0.8050847457627118,
+      "groups": 236,
+      "mean_regret_kJ_mol": 2.083858071743631,
+      "median_regret_kJ_mol": 0.0,
+      "method": "MACE-MP-0"
+    },
+    {
+      "budget": 2,
+      "discovery_pct": 91.52542372881356,
+      "discovery_rate": 0.9152542372881356,
+      "groups": 236,
+      "mean_regret_kJ_mol": 0.5553927046733628,
+      "median_regret_kJ_mol": 0.0,
+      "method": "MACE-OFF23"
+    },
+    {
+      "budget": 2,
+      "discovery_pct": 84.7457627118644,
+      "discovery_rate": 0.847457627118644,
+      "groups": 236,
+      "mean_regret_kJ_mol": 1.2496173656645322,
+      "median_regret_kJ_mol": 0.0,
+      "method": "Minimum volume"
+    },
+    {
+      "budget": 2,
+      "discovery_pct": 91.10169491525424,
+      "discovery_rate": 0.9110169491525424,
+      "groups": 236,
+      "mean_regret_kJ_mol": 0.6520260661245072,
+      "median_regret_kJ_mol": 0.0,
+      "method": "Physics-informed logistic"
+    }
+  ]
+}

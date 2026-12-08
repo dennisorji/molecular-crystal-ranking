@@ -1,0 +1,115 @@
+{
+  "status": "FINAL_HELD_OUT_EVALUATION_COMPLETE",
+  "frozen_test_protocol_sha256": "c36d90357d296c6ccb799101df0bb20f1a4ad17df2e980a59dc6a862b5ff3143",
+  "frozen_model_sha256": "65331a14477e6828eca10ab809eb720afe71f5e6e63f3281e2cb54f83ec4d445",
+  "committed_query_plan_sha256": "5a42bf648bc85008231e2766eceb2bf4cfe2926413299d588e295716af54f05f",
+  "committed_query_manifest_sha256": "f8a84269c123671e90253d6196289bc496fbf89b42ab71137b66eed73ddb18e3",
+  "test_geometry_features_sha256": "b8bead64174b30965e418dfb6ea8f9f80b4f37258b4be4110a4fbc80bd9eb61a",
+  "test_oracle_source_sha256": "bfc8fab3fbc14855a55eb61dcc501803838330580194562007a56574535dadf0",
+  "evaluation_csv_sha256": "0b163518dd858a3ea7c8128d25e23cab0c3965622548cc6891c91f35eff619e4",
+  "test_groups": 49,
+  "test_candidates": 165,
+  "distinct_test_refcodes": 46,
+  "models_refitted_or_retuned": false,
+  "test_energies_evaluated": true,
+  "acquisition": "Retrospective, fixed, nonadaptive endpoint-energy queries",
+  "aggregate": [
+    {
+      "budget": 1,
+      "policy": "exact_uniform_random",
+      "groups": 49,
+      "discovery": 0.30272108843537415,
+      "mean_regret_kJ_mol": 12.478142375944511
+    },
+    {
+      "budget": 1,
+      "policy": "minimum_volume",
+      "groups": 49,
+      "discovery": 0.6122448979591837,
+      "mean_regret_kJ_mol": 4.630944528396658
+    },
+    {
+      "budget": 1,
+      "policy": "model",
+      "groups": 49,
+      "discovery": 0.7142857142857143,
+      "mean_regret_kJ_mol": 2.862732622765873
+    },
+    {
+      "budget": 2,
+      "policy": "exact_uniform_random",
+      "groups": 49,
+      "discovery": 0.6054421768707483,
+      "mean_regret_kJ_mol": 5.171140728141316
+    },
+    {
+      "budget": 2,
+      "policy": "minimum_volume",
+      "groups": 49,
+      "discovery": 0.8571428571428571,
+      "mean_regret_kJ_mol": 1.1716980888494768
+    },
+    {
+      "budget": 2,
+      "policy": "model",
+      "groups": 49,
+      "discovery": 0.9387755102040817,
+      "mean_regret_kJ_mol": 0.6136316044522995
+    }
+  ],
+  "paired_comparison": [
+    {
+      "budget": 1,
+      "groups": 49,
+      "improved_discovery": 6,
+      "worsened_discovery": 1,
+      "unchanged_discovery": 42,
+      "discovery_gain_pp": 10.204081632653061,
+      "mean_regret_reduction_kJ_mol": 1.768211905630785
+    },
+    {
+      "budget": 2,
+      "groups": 49,
+      "improved_discovery": 5,
+      "worsened_discovery": 1,
+      "unchanged_discovery": 43,
+      "discovery_gain_pp": 8.16326530612245,
+      "mean_regret_reduction_kJ_mol": 0.5580664843971775
+    }
+  ],
+  "reference_cluster_bootstrap": {
+    "unit": "csd_refcode",
+    "draws": 5000,
+    "seed": 87219,
+    "model_refitted_during_bootstrap": false,
+    "intervals": {
+      "1": {
+        "discovery_gain_pp_95pct_interval": [
+          0.0,
+          20.833333333333336
+        ],
+        "regret_reduction_kJ_mol_95pct_interval": [
+          0.47635644659751114,
+          3.373559784810766
+        ]
+      },
+      "2": {
+        "discovery_gain_pp_95pct_interval": [
+          0.0,
+          18.0
+        ],
+        "regret_reduction_kJ_mol_95pct_interval": [
+          -0.4874255448427531,
+          1.7262815736293446
+        ]
+      }
+    }
+  },
+  "limits": [
+    "Provisional DFT-derived screening and endpoint labels",
+    "Already-relaxed geometry inputs",
+    "No demonstrated relaxation-cost savings",
+    "Internal test, not external dataset generalization",
+    "Bootstrap does not account for representation-selection uncertainty"
+  ]
+}

@@ -23,6 +23,10 @@ Historical paths under /content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-a
 
 Check archive and artifact fingerprints against the saved manifests before computation. Do not run all cells indiscriminately: some intentionally refuse to overwrite existing artifacts, and some require separate runtime setups or large downloads. Use a separate scratch workspace for reproduction attempts. Preserve original outputs and the historical test partition; do not use that partition to select new models.
 
+## Aggregate result verification
+
+The selected original results are indexed in [`results/README.md`](results/README.md). Run `(cd results && sha256sum -c SHA256SUMS.txt)` from the repository root to check file integrity. The four source files for Figures 1–4 match the original figure-provenance hashes. This checks recorded bytes, not independent recalculation or a new test.
+
 ## Missing prerequisites
 
 Raw source archives, intermediate tables, checkpoints, model weights and DFT logs may be required. See DATA_AVAILABILITY.md. The presence of notebooks does not by itself establish full computational reproducibility. A manifest of redistributable artifacts and an independently tested execution procedure are still needed.

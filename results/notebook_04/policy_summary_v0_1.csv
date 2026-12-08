@@ -1,0 +1,5 @@
+policy,groups,stream_queries,exact_minima,discovery_pct,mean_regret_kJ_mol,median_regret_kJ_mol
+frozen,192,384,178,92.7083333333,0.529495837646,0
+greedy_adaptive,192,384,176,91.6666666667,0.591985050447,0
+anchored_adaptive,192,384,178,92.7083333333,0.529495837646,0
+boundary_aware,192,384,172,89.5833333333,0.694199459224,0
