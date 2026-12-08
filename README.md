@@ -1,52 +1,24 @@
-# Decision Reliability in Molecular-Crystal Energy Ranking
+# Molecular-crystal polymorph-ranking figures
 
-Research code and computational records for a study of retrospective molecular-crystal energy ranking, decision-oriented reference-energy acquisition, and the physical reliability of machine-learned interatomic potentials.
+This directory contains the six original rendered manuscript figures recovered from the archived `Polymorph_Preprint_v0_4_Package.zip` (20 November 2026). The PNG files have been copied byte-for-byte; they were not regenerated for this recovery package.
 
-**Author:** Dennis Obinna Orji  
-**Manuscript status:** Preprint in preparation. No DOI or publication claim is made.
+## Figure inventory and provenance
 
-## Scientific questions
+| Figure | File | Source |
+|---|---|---|
+| 1 | `Fig01_notebook02_historical_discovery.png` | Notebook 02; `test_vdw_ranker_evaluation_summary_v0_1.json` |
+| 2 | `Fig02_notebook04_acquisition_policies.png` | Notebook 04; `policy_summary_v0_1.csv` |
+| 3 | `Fig03_notebook06_model_discovery.png` | Notebook 06; `matched_classical_mlip_full_v0_1.json` |
+| 4 | `Fig04_notebook06_decision_value_uncertainty.png` | Notebook 06; `second_query_allocation_bootstrap_v0_1.json` |
+| 5 | `Fig05_notebook05_information_vs_regret.png` | Notebook 05, executed cell 35 |
+| 6 | `Fig06_notebook02_two_query_group_heterogeneity.png` | Notebook 02, executed cell 55 |
 
-- Can geometry-derived packing descriptors improve low-energy candidate selection beyond minimum volume?
-- Does sequential acquisition of energy labels improve decisions at matched query budgets?
-- Can pretrained interatomic potentials improve ranking, and how sensitive are their predictions to geometry and dispersion treatment?
+The two JSON files preserve the original v0.2 (Figures 1–4) and v0.4 (Figures 5–6) source/checksum records. Figure 5 records the observed minima, mean regrets, and paired interval from its source output. Figure 6 records the candidate-group strata and the baseline/model success counts.
 
-## Research workflow
+## Integrity and interpretation
 
-| Notebook | Focus |
-|---|---|
-| 01 | Environment, OMC25 provenance, structural screening, benchmark construction |
-| 02 | Geometry representation, pairwise ranking, frozen internal test |
-| 03 | Decision-level physical interpretation and independent periodic DFT |
-| 04 | Sequential acquisition, adaptive updates, and failure analysis |
-| 05 | Decision value, variable budgets, information-based acquisition |
-| 06 | MACE-OFF23 / MACE-MP-0 ranking, risk estimation, query allocation |
-| 07 | Cambridge seventh CSP blind-test structural case studies and physical reliability |
+All six PNG SHA-256 digests were independently recomputed and matched (i) the original v0.2/v0.4 figure manifests and (ii) the figure entries in `Source_Integrity_Manifest.json` from the 23 November 2026 manuscript finalization package. The finalization package's alternative filenames refer to byte-identical copies.
 
-The seven cleaned notebooks are committed under [`notebooks/`](notebooks/). Their SHA-256 checksums are recorded in [`NOTEBOOK_SHA256SUMS.txt`](NOTEBOOK_SHA256SUMS.txt).
+These are preserved aggregate research figures, not new experiments or newly estimated statistical tests. Their populations differ and must not be pooled. The figures do not establish thermodynamic polymorph stability, a prospective pre-DFT workflow, or demonstrated DFT cost savings.
 
-## Key findings
-
-The screened OMC25 benchmark comprises 348 ranking groups and 1,154 candidate configurations. The original frozen internal test (49 groups; 165 candidates) showed improved observed minimum-energy discovery for volume plus normalized van der Waals overlap versus minimum volume alone (71.43% versus 61.22% at one query; 93.88% versus 85.71% at two queries). Only the one-query regret-reduction interval excluded zero among the four reported paired test intervals.
-
-Independent fixed-geometry Quantum ESPRESSO PBE-D3 calculations reproduced the ordering of the selected JAGFOM reference pair, but a residual cross-method energy-gap discrepancy remained. Adaptive and information-based strategies did not establish consistent decision superiority. MACE-OFF23 improved observed ranking in eligible development populations; the Cambridge case studies revealed substantial dependence on potential, geometry preparation, and dispersion treatment.
-
-## Scope and limitations
-
-The benchmark uses stored DFT-derived geometries and recorded reference-energy labels. Query counts are not measured total computational costs. Neither the internal ranking results nor the Cambridge structural case studies certify thermodynamic polymorph stability, comprehensive external energy-ranking accuracy, or prospective DFT savings. Possible MLIP pretraining exposure remains unresolved. Negative and inconclusive results are part of the scientific record.
-
-## Environment and release inventory
-
-Recorded notebook-specific software environments are documented in [`ENVIRONMENT.md`](ENVIRONMENT.md). The location and release status of derived tables, atomistic calculations, model outputs, figures, and supplementary materials are summarized in [`ARTIFACT_INVENTORY.md`](ARTIFACT_INVENTORY.md). The source-to-figure map is documented in [`FIGURE_PROVENANCE.md`](FIGURE_PROVENANCE.md). The verified OMC25 source record and initial runtime snapshot are in [`manifests/`](manifests/).
-
-## Repository status
-
-The seven cleaned notebooks and their integrity manifest are now committed. The repository is not yet a complete executable reproduction package: permitted derived artifacts, source tables, figure files, and a tested fresh-environment execution workflow still require separate curation and verification.
-
-- [Notebook index](notebooks/README.md)
-- [Reproducibility notes](REPRODUCIBILITY.md)
-- [Data and artifact policy](DATA_AVAILABILITY.md)
-- [Citation metadata](CITATION.cff)
-- [License](LICENSE)
-
-The MIT license applies to original software and associated documentation only. Third-party datasets, model weights, pseudopotentials and other externally sourced material retain their own terms. The manuscript DOI and archived release will be added when available.
+The original notebook snapshots and underlying result CSV/JSON files remain separate project artifacts; the manifests record the source filenames and hashes available at figure-generation time.

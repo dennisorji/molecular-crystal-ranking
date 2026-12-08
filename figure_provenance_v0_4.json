@@ -1,0 +1,57 @@
+{
+  "status": "figures_from_existing_executed_notebook_outputs_only",
+  "created_utc": "2026-11-20T10:54:56.877408+00:00",
+  "notebooks": {
+    "02": {
+      "filename": "02_geometry_representation_and_methodology (1).ipynb",
+      "sha256": "699bc551d0f18882f6ef0815872c761f94c10d299dbef96e43a2564d0cab0bc7"
+    },
+    "04": {
+      "filename": "Notebook_04_Decision_Directed_Sequential_Acquisition.ipynb",
+      "sha256": "abe6d903f49e4a80c695fe19410e3f8f52286f40a19443f7774584944deb0dbc"
+    },
+    "05": {
+      "filename": "Notebook_05_Decision_Value_Acquisition_Design.ipynb",
+      "sha256": "d2430cf7ac5992be432a84396e225dc6513c24d2d9474b7c86f2ed181ecbd377"
+    }
+  },
+  "figure_5": {
+    "path": "Fig05_notebook05_information_vs_regret.png",
+    "sha256": "8ecfb67506b96792e08b0e886c70cc39bf741254abd5d3a632b8edb300a2f404",
+    "notebook": "05",
+    "executed_cell": 35,
+    "observed_minima": [
+      178,
+      134
+    ],
+    "mean_regret_kJ_mol": [
+      0.529496,
+      2.810517
+    ],
+    "paired_interval_kJ_mol": [
+      -3.130527,
+      -1.514427
+    ]
+  },
+  "figure_6": {
+    "path": "Fig06_notebook02_two_query_group_heterogeneity.png",
+    "sha256": "a3ab2990d0d26e55c3e6422a8c7c06280f7ae61c35c09791d5e40a6d7c584f03",
+    "notebook": "02",
+    "executed_cell": 55,
+    "group_counts": [
+      31,
+      18
+    ],
+    "baseline_successes": [
+      29,
+      13
+    ],
+    "model_successes": [
+      31,
+      15
+    ]
+  },
+  "models_retrained": false,
+  "dft_rerun": false,
+  "original_notebooks_modified": false
+}

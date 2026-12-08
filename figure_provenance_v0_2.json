@@ -1,0 +1,38 @@
+{
+  "status": "derived_figures_from_preserved_notebook_outputs_no_new_experiments",
+  "sources": {
+    "01": {
+      "notebook": "02",
+      "file": "test_vdw_ranker_evaluation_summary_v0_1.json",
+      "sha256": "286531770894ecab5dca170c8a0c7328a8a264ca9b89c7c997dda27975461203"
+    },
+    "02": {
+      "notebook": "04",
+      "file": "policy_summary_v0_1.csv",
+      "sha256": "8f5df7698372c3dcd0cc695ab3c478ac0c6c22ae328a308fe6febd7fde70e0b5",
+      "validated_against_notebook05_checkpoint": true
+    },
+    "03": {
+      "notebook": "06",
+      "file": "matched_classical_mlip_full_v0_1.json",
+      "sha256": "9e7c89e063edc9ffe49c443daf48f3d42c552f23d718ff55fa34c32962ca9b40"
+    },
+    "04": {
+      "notebook": "06",
+      "file": "second_query_allocation_bootstrap_v0_1.json",
+      "sha256": "85aa56346ff68d24dc7adbbcddf16499e6e9632b4e10b1783dad0120cd893506"
+    }
+  },
+  "figures": {
+    "Fig04_notebook06_decision_value_uncertainty.png": "105e6e3419182f8f1f5ef4fd23eba795206a05c791a1eeff54f8ea45c7c2245d",
+    "Fig03_notebook06_model_discovery.png": "f4728d9ae7b95b7378f1147aa309eed27f20ee19f05e80e82953c76cecc5cff3",
+    "Fig02_notebook04_acquisition_policies.png": "803c156ea6895bcf4987916e07f94d5f1d62adb9d01d7cdad3f75aa79aee7bf0",
+    "Fig01_notebook02_historical_discovery.png": "4870824d67247dff0365cb1ea72921cc6eaa985af3fc97126852719d2d8496ba"
+  },
+  "notes": [
+    "Aggregate figures, not new statistical tests.",
+    "Plot populations differ; do not pool percentages.",
+    "Error bar intervals are reported source intervals, not newly estimated.",
+    "No thermodynamic polymorph or DFT cost-saving claim."
+  ]
+}
