@@ -1,0 +1,34 @@
+{
+  "Z": 2,
+  "absolute_gap_change_kJ_mol": 0.0028027237494114843,
+  "cutoff_convergence_established": false,
+  "delta_energy_Ry_per_cell": 0.1265387500000088,
+  "ecutrho_Ry": 600,
+  "ecutwfc_Ry": 60,
+  "first_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc60_rho600_row_206946_20261106T141432175609Z/scf_report.json",
+  "first_report_sha256": "8420521f779b0323be5dd96c1b7109a09ed8547c7bfe77dccec22d3979ce1d5c",
+  "fixed_geometry": true,
+  "gap_change_kJ_mol": -0.0028027237494114843,
+  "gap_kJ_mol": 83.05686062346328,
+  "kpoint_convergence_established": false,
+  "locked_test_unchanged": true,
+  "mesh": [
+    3,
+    3,
+    3
+  ],
+  "previous_comparison": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_2x2x3_wfc60_rho600_row_274568_20261106T132136012376Z/paired_comparison.json",
+  "previous_gap_kJ_mol": 83.05966334721269,
+  "previous_mesh": [
+    2,
+    2,
+    3
+  ],
+  "ranking_unchanged": true,
+  "relaxed_minima_established": false,
+  "row_206946_energy_Ry_per_cell": -884.77025312,
+  "row_274568_energy_Ry_per_cell": -884.89679187,
+  "second_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc60_rho600_row_274568_20261106T204738274906Z/scf_report.json",
+  "second_report_sha256": "1982296fe17878a80a1c09cfabee5da3f70970f0daa6509b54d5df62a0581319",
+  "status": "MATCHED_3x3x3_SCF_COMPLETED"
+}

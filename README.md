@@ -45,11 +45,11 @@ The six original manuscript figures and both historical provenance manifests are
 
 ## Selected results
 
-Six original aggregate result files are available under [`results/`](results/), including the four source tables for Figures 1–4, the Notebook 05 scientific closure and the Notebook 06 validation-risk evaluation. See the [result inventory](results/README.md) and [checksums](results/SHA256SUMS.txt).
+Selected result records from all seven notebooks are available under [`results/`](results/): 21 preserved original files and two labeled extracts from the saved outputs for Figures 5–6. They include benchmark readiness, historical evaluation, matched acquisition, independent fixed-geometry QE reports and Cambridge physical-reliability diagnostics. See the [result inventory](results/README.md) and [checksums](results/SHA256SUMS.txt).
 
 ## Repository status
 
-The seven cleaned notebooks, their integrity manifest, the six original figures, and both figure provenance manifests, and six selected aggregate result files are committed. The repository is not yet a complete executable reproduction package: additional permitted derived artifacts, remaining source tables, and a tested fresh-environment execution workflow still require separate curation and verification.
+The seven cleaned notebooks, their integrity manifest, the six original figures, both figure provenance manifests, and 23 selected result records are committed. The repository is not yet a complete executable reproduction package: additional permitted derived artifacts, remaining source tables, and a tested fresh-environment execution workflow still require separate curation and verification.
 
 - [Notebook index](notebooks/README.md)
 - [Reproducibility notes](REPRODUCIBILITY.md)

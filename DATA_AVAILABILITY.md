@@ -16,7 +16,7 @@ The six original rendered manuscript figures and both historical figure provenan
 
 ## Derived artifacts
 
-Six author-generated aggregate result files are available in [`results/`](results/) with a [source index](results/README.md) and [SHA-256 manifest](results/SHA256SUMS.txt). These include the original four figure-source tables for Figures 1–4. No individual crystal records or raw third-party artifacts are included in this release stage. Remaining partition manifests, feature tables, query histories, model records and DFT reports require separate curation and redistribution checks. Full reproduction completeness is not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
+23 selected author-generated research records (21 original files and two labeled notebook-output extracts) are available in [`results/`](results/) with a [source index](results/README.md) and [SHA-256 manifest](results/SHA256SUMS.txt). These include the original four figure-source tables for Figures 1–4, aggregate extracts for Figures 5–6, benchmark closure, selected independent DFT report summaries and Cambridge model-prediction diagnostics. No raw third-party crystal structures, reference-energy tables, weights or pseudopotentials were added. Remaining partition manifests, feature tables, query histories, model records and raw DFT inputs/outputs require separate curation and redistribution checks. Full reproduction completeness is not yet established. Do not treat a listed artifact as downloadable until it appears in the repository or a linked archive.
 
 No preprint DOI or permanent data archive has been assigned in this documentation.
 

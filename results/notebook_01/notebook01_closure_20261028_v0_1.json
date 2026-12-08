@@ -1,0 +1,32 @@
+{
+  "notebook": "01_environment_provenance_audit.ipynb",
+  "closure_date": "2026-10-28",
+  "created_utc": "2026-10-28T14:54:45.122795+00:00",
+  "status": "CLOSED_PRELIMINARY_AUDIT",
+  "readiness_decision": "PROVISIONAL_GO_FOR_TRAINING_ONLY_METHOD_DEVELOPMENT",
+  "training_groups": 240,
+  "training_candidate_geometries": 794,
+  "one_query_volume_success": 0.5375,
+  "two_query_volume_success": 0.8458333333333333,
+  "severe_one_query_failures": 60,
+  "severe_two_query_failures": 12,
+  "predictive_ml_trained": false,
+  "final_polymorph_labels_certified": false,
+  "heldout_test_evaluated": false,
+  "dft_relaxation_savings_demonstrated": false,
+  "next_notebook": "02_geometry_representation_and_methodology.ipynb",
+  "research_policy": "Scientific evidence determines methodology, experimental progression, and final paper title.",
+  "source_sha256": {
+    "research_checkpoint_20261026_v1.json": "10cd88dee2a96e367b5c3524b04e5075dac67499a31c6e3757c94e069f75ac2f",
+    "provisional_benchmark_readiness_v0_1.json": "c464f3a06b7193c1de6b0e3af6bbd8ecef6765cef19322b7e62d09a94a8f0df8",
+    "provisional_pilot_splits_v0_1.csv": "670215370fcb8853ed93da2c2025f1e1c9d7c8f2ad44e29e0f6077132c5081c2",
+    "chemical_split_independence_v0_1.csv": "cc92e68471d52525bb99324fbe16211d13c8d0dcc08aaf6a47f76dd20c93d349",
+    "train_random_oracle_pilot_v0_1.csv": "1d65ac571e8c6ec80745a2947389dfe9708955e65c5db4eae759e09933511c31",
+    "train_volume_acquisition_baselines_v0_1.csv": "8df17473a42f6430270ce662f3ab496e84fa86dce3d35bf91dcb773f1100d695",
+    "train_stage_volume_confound_v0_1.csv": "fcf11ec729e2c0c4b43296deb822691f2747802c2e5d0321b190ac75d9f169b8",
+    "train_volume_failure_mechanisms_v0_1.csv": "6162281e4a1c06404fb35701c0fbfc802e900bd73ce8ffe617f4279912c37791",
+    "train_volume_failure_stage_patterns_v0_1.csv": "20d0192114b4e63e5e433ac7d4da65ece83dad0312bd039a56f8d38b9ea58e0b",
+    "train_volume_failure_candidate_profiles_v0_1.csv": "ffa96d1e82a7fa197699317d5c174a614117726dc426edcdcd6a1b8ffc7a2435",
+    "train_severe_volume_misses_provenance_v0_1.csv": "773114192e660078019bbcb0744698013432f7274123922b83a9eaa731bcf2dc"
+  }
+}

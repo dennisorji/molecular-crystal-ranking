@@ -1,0 +1,62 @@
+{
+  "frozen_test_accessed": false,
+  "historical_vasp_kpoint_grids_verified": false,
+  "new_dft_calculations": false,
+  "omc25_incar": {
+    "EDIFF": 1e-06,
+    "ENCUT": 520,
+    "GGA": "PE",
+    "ISIF": 3,
+    "ISMEAR": 0,
+    "IVDW": 11,
+    "PREC": "Normal",
+    "SIGMA": 0.1
+  },
+  "omc25_incar_git_blob_sha1": "a10b1b3552b87c871734e64654ae02887467d25f",
+  "omc25_script_auto_kspacing": true,
+  "qe_calculations": {
+    "206946": {
+      "input_sha256": "764362a2c45a3903a0bfd969bb0524232eb87956b579d34b692c8dd7392b10f4",
+      "qe_kpoint_mesh_and_shift": [
+        3,
+        3,
+        3,
+        0,
+        0,
+        0
+      ],
+      "qe_settings": {
+        "conv_thr": "1.0d-8",
+        "dftd3_version": "3",
+        "ecutrho": "800",
+        "ecutwfc": "80",
+        "input_dft": "PBE",
+        "nspin": "1",
+        "occupations": "fixed",
+        "vdw_corr": "grimme-d3"
+      }
+    },
+    "274568": {
+      "input_sha256": "0a40f4fd99b0b39618c2a0be9701b347b7d0c104171c87f7914b45199f2b8b1c",
+      "qe_kpoint_mesh_and_shift": [
+        3,
+        3,
+        3,
+        0,
+        0,
+        0
+      ],
+      "qe_settings": {
+        "conv_thr": "1.0d-8",
+        "dftd3_version": "3",
+        "ecutrho": "800",
+        "ecutwfc": "80",
+        "input_dft": "PBE",
+        "nspin": "1",
+        "occupations": "fixed",
+        "vdw_corr": "grimme-d3"
+      }
+    }
+  },
+  "status": "VASP_QE_SETTINGS_AUDITED"
+}

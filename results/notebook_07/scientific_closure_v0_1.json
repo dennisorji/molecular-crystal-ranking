@@ -1,0 +1,48 @@
+{
+  "conclusions": [
+    "Model-dependent energy ordering observed",
+    "Geometry-dependent ranking sensitivity observed",
+    "Dispersion-dependent ranking changes observed",
+    "Substantial residual forces in XXXII seed geometries",
+    "New independent evaluation cohort not established"
+  ],
+  "created_utc": "2026-11-18T12:58:44.186822+00:00",
+  "evidence": {
+    "XXXII_force_diagnostic": {
+      "relative_path": "cambridge_XXXII_force_diagnostic_v0_1/fixed_seed_forces_v0_1.json",
+      "sha256": "2f226f7ae4558ad9e0ba9bb8fedb965b261bd2f54ffd77ddfa05ec0684dbcb23"
+    },
+    "XXXII_seed_comparison": {
+      "relative_path": "cambridge_XXXII_seed_comparison_v0_1/three_model_fixed_seed_comparison_v0_1.json",
+      "sha256": "c801f7759ae5c6c38e5a1bda66b6e11b04d61051cf961ef887d19b16d3088656"
+    },
+    "XXXI_dispersion": {
+      "relative_path": "cambridge_XXXI_D3BJ_ranking_v0_1/mp0_d3bj_ranking_v0_1.json",
+      "sha256": "bf7efd218ff06320a4a99c7c75dfc1e60c28feb2f19c5112b03dc2cf3b2d29fb"
+    },
+    "model_manifest": {
+      "relative_path": "cambridge_XXXI_models_verified_v0_1.json",
+      "sha256": "c3c97927cf2bad3c13c4a1a8babdeca083a0d5fe19fa0380cf19c4feb7699c8e"
+    },
+    "structure_inventory": {
+      "relative_path": "cambridge_structure_audit_v0_1.json",
+      "sha256": "27193f2e4cba4048e7abdd75aa25e301afb706e6a75ed339823498e49d2564d4"
+    }
+  },
+  "interpretation": "Exploratory physical-reliability evidence; not a validated general polymorph-ranking benchmark.",
+  "next_phase": "Manuscript evidence consolidation and scientific quality control.",
+  "notebook": "07 Independent Benchmark and Physical Reliability",
+  "previous_checkpoints_modified": false,
+  "research_scope": {
+    "cambridge_targets_studied": [
+      "XXXI",
+      "XXXII"
+    ],
+    "converged_crystal_minima_established": false,
+    "finite_temperature_stability_established": false,
+    "new_acquisition_superiority_established": false,
+    "new_independent_DFT_in_notebook07": false,
+    "retrospective_diagnostics": true
+  },
+  "status": "CLOSED_EXPLORATORY_RESEARCH"
+}

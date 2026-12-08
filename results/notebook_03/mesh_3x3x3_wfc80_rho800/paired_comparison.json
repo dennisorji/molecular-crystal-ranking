@@ -1,0 +1,64 @@
+{
+  "Z": 2,
+  "baseline_comparison": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc60_rho600_row_274568_20261106T204738274906Z/paired_comparison.json",
+  "baseline_cutoffs_Ry": [
+    60,
+    600
+  ],
+  "baseline_gap_kJ_mol": 83.05686062346328,
+  "change_in_gap_kJ_mol": -0.014998166723046324,
+  "exhaustive_cutoff_convergence_established": false,
+  "fixed_geometry": true,
+  "full_kpoint_convergence_established": false,
+  "higher_cutoffs_Ry": [
+    80,
+    800
+  ],
+  "higher_gap_kJ_mol": 83.04186245674023,
+  "locked_test_unchanged": true,
+  "lower_energy_row": 274568,
+  "mesh": [
+    3,
+    3,
+    3
+  ],
+  "new_dft_calculations_performed": false,
+  "numerical_stability_supported": true,
+  "ranking_unchanged": true,
+  "relative_change_percent": -0.01805770963465647,
+  "results": {
+    "60_600": {
+      "206946": {
+        "energy_Ry_per_cell": -884.77025312,
+        "scf_input_sha256": "a5fe3f7882fcdb35428447171d6157bc131ad966600fba949bf629fea0ae2ae6",
+        "scf_output_sha256": "aa781737ad98acdb045325c726a44c9a1231be658f768d025e44a7da24323b94",
+        "scf_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc60_rho600_row_206946_20261106T141432175609Z/scf_report.json",
+        "scf_report_sha256": "8420521f779b0323be5dd96c1b7109a09ed8547c7bfe77dccec22d3979ce1d5c"
+      },
+      "274568": {
+        "energy_Ry_per_cell": -884.89679187,
+        "scf_input_sha256": "7cf335f16206218d1b559455c641462942948f88616babf9e160d9c3b3d81bc1",
+        "scf_output_sha256": "c0826b7d081caed9b1e3710fd2ab53c09c8ffe620845ba9e2fba02d1f40f6f38",
+        "scf_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc60_rho600_row_274568_20261106T204738274906Z/scf_report.json",
+        "scf_report_sha256": "1982296fe17878a80a1c09cfabee5da3f70970f0daa6509b54d5df62a0581319"
+      }
+    },
+    "80_800": {
+      "206946": {
+        "energy_Ry_per_cell": -884.78600724,
+        "scf_input_sha256": "764362a2c45a3903a0bfd969bb0524232eb87956b579d34b692c8dd7392b10f4",
+        "scf_output_sha256": "0419d73a37fc1c7e332d2e082083a9761b1a8c1e0552f7f2f0972ebe3d65dc67",
+        "scf_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc80_rho800_row_206946_20261107T104639059311Z/scf_report.json",
+        "scf_report_sha256": "b5d800af41f8de0b9fa4d9352494c08adbf7b082adae7b30829a7e220e582686"
+      },
+      "274568": {
+        "energy_Ry_per_cell": -884.91252314,
+        "scf_input_sha256": "0a40f4fd99b0b39618c2a0be9701b347b7d0c104171c87f7914b45199f2b8b1c",
+        "scf_output_sha256": "348da4cf62ff8030a7ef5b70a098a653bd5a13e39f5e08d649eaaca38644201e",
+        "scf_report": "/content/drive/MyDrive/JCTC_Polymorph_Project/polymorph-al/atomistic/jagfom_reference_pair_v0_1/dft_validation_v0_1/kpoint_screening_v0_1/mesh_3x3x3_wfc80_rho800_row_274568_20261107T114246406673Z/scf_report.json",
+        "scf_report_sha256": "9caea98931caf405e701d0d9cd0777e686d711a9a00bf27df55c20b35751389a"
+      }
+    }
+  },
+  "status": "MATCHED_DENSE_MESH_CUTOFF_CHECK_COMPLETED"
+}

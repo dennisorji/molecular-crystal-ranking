@@ -26,4 +26,4 @@ The original notebook snapshots and underlying result CSV/JSON files remain sepa
 
 ## Available original source results
 
-The four v0.2 figure-source files are committed in [`../results/`](../results/) and match their original recorded hashes. See the [results index](../results/README.md). Figures 5 and 6 continue to use the historical executed notebook outputs documented in the v0.4 provenance record.
+The four v0.2 figure-source files are committed in [`../results/`](../results/) and match their original recorded hashes. See the [results index](../results/README.md). Figures 5 and 6 continue to use the historical executed notebook outputs documented in the v0.4 provenance record; the new [Figure 5 extract](../results/notebook_05/figure05_immediate_discovery_extract.json) and [Figure 6 extract](../results/notebook_02/figure06_group_size_extract.json) make the aggregate values accessible without rerunning experiments.

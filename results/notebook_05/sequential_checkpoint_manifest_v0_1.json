@@ -1,0 +1,28 @@
+{
+  "checkpoint": "notebook05_sequential_learning_v0_1",
+  "conclusion": "Seed-trained Fisher-information acquisition did not improve sequential pre-acquisition top-two energy-selection regret.",
+  "development_csd_blocks": 186,
+  "development_groups": 192,
+  "energy_queries_per_policy": 384,
+  "frozen_plan_sha256": "5a469109e5a2cb60091ed096eb49a62433e3f5261e663544991a891394a0ac40",
+  "frozen_policy_manifest_sha256": "09657d55ff92bfc395f73d05da93d5767624b745e99f4be58793f7696bd2f61c",
+  "held_out_test_accessed": false,
+  "mean_prequery_regret_kJ_mol": 0.591985,
+  "mean_regret_reduction_kJ_mol": 0.0,
+  "new_model_fitting_at_checkpoint": false,
+  "order_only_changes": 2,
+  "original_seed_manifest_sha256": "4d1dd0b8e1386d22633362ea1e96cedcf55302d4e69d913842d004c08eab0d56",
+  "ranking_changes": 7,
+  "research_decision": "Do not promote the tested information-gain policy over the fixed-top-two baseline.",
+  "result_files_sha256": {
+    "changed_selection_outcomes_v0_1.csv": "648cb0cf68d76d91b2a595f1444c11f8583c49fd045f5f1989f7c91a680113d8",
+    "paired_learning_v0_1.csv": "c105ae45e3639e508cdd4f6ea17fe39decfeb165693de71a513fa9291d341bef",
+    "ranking_change_audit_v0_1.csv": "8d723a6de638a7dcc7b3b2b2b5eb6c25d2f6cd7d2df3c4e9222c18ed590fab54",
+    "sequential_replay_v0_1.csv": "1775aa5f4124184a84ccd6001f96be71c170f7f69dc66663f3e3af7453c8fb23",
+    "training_accounting_v0_1.csv": "cbff28135b13783d89b0098021df8bbafab8258261fb52bc5ea205f3b43c405b",
+    "unresolved_failures_v0_1.csv": "b4af8119a7ec9362e2eb41412c2e49e14f6678d4292bdfce2a4e6f68648ce12a"
+  },
+  "shared_failure_groups": 16,
+  "successful_groups_per_policy": 176,
+  "top_two_set_changes": 5
+}

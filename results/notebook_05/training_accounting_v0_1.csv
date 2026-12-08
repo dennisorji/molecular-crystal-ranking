@@ -1,0 +1,3 @@
+policy,groups_processed,labels_acquired,additional_directed_pairs,skipped_tied_pairs
+fixed_top_two,192,384,384,0
+seed_fisher_information,192,384,384,0

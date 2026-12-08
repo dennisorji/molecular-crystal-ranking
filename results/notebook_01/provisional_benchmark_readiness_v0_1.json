@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-28T14:43:59.745235+00:00",
+  "status": "PROVISIONAL_GO_FOR_TRAINING_ONLY_METHOD_DEVELOPMENT",
+  "training_groups": 240,
+  "training_candidates": 794,
+  "severe_one_query_failures": 60,
+  "severe_two_query_failures": 12,
+  "severe_same_stage_failures": 18,
+  "severe_cross_stage_failures": 42,
+  "severe_full_oxtalign_matches": 0,
+  "shared_xtal_id_exceptions": 2,
+  "previous_periodic_validation_pairs": 1,
+  "scientific_authorization": {
+    "training_only_method_design": true,
+    "training_cross_validation": true,
+    "final_polymorph_certification": false,
+    "final_benchmark_frozen": false,
+    "held_out_test_evaluation": false,
+    "dft_relaxation_cost_savings_claim": false
+  },
+  "unresolved_limitations": [
+    "Two shared-identifier structural exceptions",
+    "Periodic equivalence unverified for most severe pairs",
+    "DFT-relaxed input geometry is not free pre-DFT information",
+    "Broader scaffold independence not certified",
+    "Reference ranking labels remain provisional",
+    "Pilot population selected using DFT-derived quality indicators"
+  ],
+  "source_checksums": {
+    "train_volume_failure_stage_patterns_v0_1.csv": "20d0192114b4e63e5e433ac7d4da65ece83dad0312bd039a56f8d38b9ea58e0b",
+    "train_severe_volume_misses_provenance_v0_1.csv": "773114192e660078019bbcb0744698013432f7274123922b83a9eaa731bcf2dc"
+  }
+}

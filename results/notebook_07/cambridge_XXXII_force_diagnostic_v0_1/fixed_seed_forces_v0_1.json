@@ -1,0 +1,81 @@
+{
+  "archive_sha256": "a50eb1f5902137ab84e97f78dac2b20eeff1451a88219f86e58b668d09517e2d",
+  "cell_stress_evaluated": false,
+  "experiment": "XXXII_fixed_seed_residual_forces",
+  "force_units": "eV/angstrom",
+  "geometry_optimization_performed": false,
+  "independent_DFT_performed": false,
+  "results": {
+    "A_major": {
+      "MP0_D3BJ": {
+        "atoms_above_0p05_eV_per_A": 152,
+        "atoms_above_0p10_eV_per_A": 142,
+        "energy_eV_per_fu": -485.8636325174721,
+        "energy_reproduction_error_eV_per_fu": 0.0,
+        "max_force_eV_per_A": 1.3684596408288021,
+        "median_force_eV_per_A": 0.2678459899886628,
+        "n_atoms": 152,
+        "rms_force_eV_per_A": 0.5784081609644829,
+        "z": 2
+      },
+      "MP0_plain": {
+        "atoms_above_0p05_eV_per_A": 152,
+        "atoms_above_0p10_eV_per_A": 140,
+        "energy_eV_per_fu": -480.6010676237884,
+        "energy_reproduction_error_eV_per_fu": 0.0,
+        "max_force_eV_per_A": 1.4118866700074086,
+        "median_force_eV_per_A": 0.27076035238760376,
+        "n_atoms": 152,
+        "rms_force_eV_per_A": 0.5870812661961878,
+        "z": 2
+      },
+      "OFF23": {
+        "atoms_above_0p05_eV_per_A": 152,
+        "atoms_above_0p10_eV_per_A": 150,
+        "energy_eV_per_fu": -67013.55381667777,
+        "energy_reproduction_error_eV_per_fu": 0.0,
+        "max_force_eV_per_A": 1.4410415218324137,
+        "median_force_eV_per_A": 0.3648843417915523,
+        "n_atoms": 152,
+        "rms_force_eV_per_A": 0.5274341506135273,
+        "z": 2
+      }
+    },
+    "B_RT_seed": {
+      "MP0_D3BJ": {
+        "atoms_above_0p05_eV_per_A": 300,
+        "atoms_above_0p10_eV_per_A": 258,
+        "energy_eV_per_fu": -486.18604673002187,
+        "energy_reproduction_error_eV_per_fu": 1.1368683772161603e-13,
+        "max_force_eV_per_A": 1.390307632086517,
+        "median_force_eV_per_A": 0.2669154256091275,
+        "n_atoms": 304,
+        "rms_force_eV_per_A": 0.5645077087439929,
+        "z": 4
+      },
+      "MP0_plain": {
+        "atoms_above_0p05_eV_per_A": 300,
+        "atoms_above_0p10_eV_per_A": 264,
+        "energy_eV_per_fu": -480.9501149536398,
+        "energy_reproduction_error_eV_per_fu": 0.0,
+        "max_force_eV_per_A": 1.4284625815951695,
+        "median_force_eV_per_A": 0.2675139841151999,
+        "n_atoms": 304,
+        "rms_force_eV_per_A": 0.5733345241244862,
+        "z": 4
+      },
+      "OFF23": {
+        "atoms_above_0p05_eV_per_A": 304,
+        "atoms_above_0p10_eV_per_A": 300,
+        "energy_eV_per_fu": -67013.40431518291,
+        "energy_reproduction_error_eV_per_fu": 0.0,
+        "max_force_eV_per_A": 1.398600298299764,
+        "median_force_eV_per_A": 0.35231442595162477,
+        "n_atoms": 304,
+        "rms_force_eV_per_A": 0.5317080509230114,
+        "z": 4
+      }
+    }
+  },
+  "source_result_sha256": "c801f7759ae5c6c38e5a1bda66b6e11b04d61051cf961ef887d19b16d3088656"
+}

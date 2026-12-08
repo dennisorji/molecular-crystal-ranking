@@ -25,7 +25,7 @@ Check archive and artifact fingerprints against the saved manifests before compu
 
 ## Aggregate result verification
 
-The selected original results are indexed in [`results/README.md`](results/README.md). Run `(cd results && sha256sum -c SHA256SUMS.txt)` from the repository root to check file integrity. The four source files for Figures 1–4 match the original figure-provenance hashes. This checks recorded bytes, not independent recalculation or a new test.
+The selected original results are indexed in [`results/README.md`](results/README.md). Run `(cd results && sha256sum -c SHA256SUMS.txt)` from the repository root to check file integrity. The four source files for Figures 1–4 match the original figure-provenance hashes. The selected DFT and Cambridge summaries preserve the recorded settings, hashes and scientific limitations. The two new figure-source extracts cite exact notebook snapshot hashes and zero-based cell indexes. This checks recorded bytes, not independent recalculation or a new test.
 
 ## Missing prerequisites
 
