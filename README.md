@@ -4,7 +4,9 @@
 
 ### Evaluating Machine-Learning Potentials, Acquisition Strategies, and Physical Validation
 
-**Dennis Obinna Orji**
+**Dennis Obinna Orji** · [ORCID](https://orcid.org/0009-0009-1674-0883)
+
+Enugu State University of Science and Technology, Enugu, Nigeria
 
 Computational chemistry · Molecular crystals · Materials informatics
 
