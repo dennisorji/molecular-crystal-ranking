@@ -13,7 +13,7 @@ The repository contains seven computational notebooks, six manuscript figures, 2
 | Periodic DFT | Notebook 03 four SCF reports, two paired energy comparisons and VASP–QE settings comparison | Raw input/output files, crystal geometries and pseudopotentials |
 | External structural diagnostics | Notebook 07 closure and three Cambridge XXXI/XXXII energy and force records | Cambridge source archive, full structure inventory and additional diagnostics |
 | Figures | Six PNGs, two historical provenance manifests, source aggregates and verified rendering workflow | Additional historical manuscript-building files |
-| Manuscript | Not included | Manuscript and supporting information |
+| Publication | [ChemRxiv preprint and supporting information](https://doi.org/10.26434/chemrxiv.15013732/v1) (external link) | Manuscript and supporting-information PDFs are hosted separately from the repository |
 
 ## Integrity and availability
 

@@ -1,5 +1,12 @@
 # Data and artifact availability
 
+## Publication and archived software
+
+- [ChemRxiv preprint and supporting information](https://doi.org/10.26434/chemrxiv.15013732/v1) (version 1, posted 10 December 2026).
+- [Zenodo research software archive](https://doi.org/10.5281/zenodo.24977446) (version 1.0.0, released 8 December 2026).
+
+The versioned archive contains the computational notebooks, selected results and figure-rendering workflow described here.
+
 ## External sources
 
 | Source | Use |

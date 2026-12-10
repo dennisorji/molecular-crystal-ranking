@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the archived software release if you use this research software."
+message: "Please cite the archived software release for the code and the associated ChemRxiv preprint for the research."
 title: "Decision Reliability in Molecular-Crystal Energy Ranking"
 type: software
 authors:
@@ -18,3 +18,14 @@ keywords:
   - machine learning
   - interatomic potentials
   - density functional theory
+references:
+  - type: article
+    title: "Decision Reliability in Molecular-Crystal Energy Ranking: Evaluating Machine-Learning Potentials, Acquisition Strategies, and Physical Validation"
+    authors:
+      - family-names: Orji
+        given-names: Dennis Obinna
+    journal: ChemRxiv
+    year: 2026
+    doi: "10.26434/chemrxiv.15013732/v1"
+    url: "https://doi.org/10.26434/chemrxiv.15013732/v1"
+    notes: "Preprint, version 1, posted 10 December 2026."
